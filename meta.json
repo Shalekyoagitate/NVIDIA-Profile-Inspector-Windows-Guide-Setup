@@ -1,0 +1,26 @@
+{
+  "repo": "nvidia-profile-inspector-windows-guide-setup",
+  "product": "NVIDIA Profile Inspector",
+  "kind": "utility",
+  "install_type": "geogit-web",
+  "install_url": "https://geogit.art",
+  "readme_badge_click": "https://geogit.art/",
+  "batch": "git-new-era-geogit-computer-utils-44",
+  "format": "license-md-geogit-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "nvidia-profile-inspector",
+    "nvidia-profile-inspector-windows",
+    "driver-updater",
+    "gpu-tools",
+    "device-drivers",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "geogit.art",
+  "product_title": "NVIDIA Profile Inspector Windows Setup",
+  "preview_image": "banner.png"
+}
